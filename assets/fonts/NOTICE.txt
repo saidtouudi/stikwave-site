@@ -1,0 +1,56 @@
+StikWave - third party notices
+
+Icons
+------
+The icon set in res/drawable (ic_search, ic_sliders, ic_back, ic_more, ic_star,
+ic_star_fill, ic_smile, ic_wave, ic_trash, ic_plus, ic_grip, ic_play, ic_check,
+ic_close, ic_chevron, ic_pencil, ic_image, ic_video, ic_palette) is taken from
+Lucide, https://lucide.dev, and is used under the ISC License.
+
+  Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part
+  of Feather (MIT). All other copyright (c) for Lucide are held by Lucide
+  Contributors 2022.
+
+  Permission to use, copy, modify, and/or distribute this software for any
+  purpose with or without fee is hereby granted, provided that the above
+  copyright notice and this permission notice appear in all copies.
+
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+  REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY
+  AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+  INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
+  LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
+  OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+  PERFORMANCE OF THIS SOFTWARE.
+
+Source for each file: https://github.com/lucide-icons/lucide/blob/main/icons/<name>.svg
+  ic_search        search.svg
+  ic_sliders       sliders-horizontal.svg
+  ic_back          chevron-left.svg
+  ic_more          ellipsis.svg
+  ic_star          star.svg
+  ic_star_fill     star.svg (filled)
+  ic_smile         smile.svg
+  ic_wave          audio-lines.svg
+  ic_trash         trash-2.svg
+  ic_plus          plus.svg
+  ic_grip          grip-vertical.svg
+  ic_play          play.svg
+  ic_check         check.svg
+  ic_close         x.svg
+  ic_chevron       chevron-right.svg
+  ic_pencil        pencil.svg
+  ic_image         image.svg
+  ic_video         video.svg
+  ic_palette       palette.svg
+
+The WhatsApp glyph (ic_whatsapp) is not part of Lucide. It is traced by hand
+from the WhatsApp logo shown in the app's own design mockups, so that the
+button matches the design; it is used only to label the action of adding a pack
+to WhatsApp.
+
+Fonts
+-----
+Inter, https://rsms.me/inter, used under the SIL Open Font License 1.1.
+Bundled as assets/fonts/Inter-Regular.ttf, Inter-Medium.ttf,
+Inter-SemiBold.ttf and Inter-Bold.ttf.
