@@ -16,17 +16,17 @@
 }
 
 :root {
-  --paper: #fafaf6;
-  --paper-2: #f2f3ea;
-  --ink: #0c1008;
-  --ink-2: #3d4436;
-  --muted: #6b7360;
-  --green: #9bc33b;
-  --green-deep: #89ae30;
-  --green-text: #5c761c;
+  --paper: #fafafb;
+  --paper-2: #f2f2f9;
+  --ink: #131318;
+  --ink-2: #3b3b45;
+  --muted: #6b6b78;
+  --primary: #5f4dff;
+  --primary-deep: #4a37e8;
+  --primary-text: #4a35e0;
   --indigo: #5f4dff;
-  --line: rgba(12, 16, 8, 0.11);
-  --line-strong: rgba(12, 16, 8, 0.2);
+  --line: rgba(18, 18, 28, 0.11);
+  --line-strong: rgba(18, 18, 28, 0.2);
   --maxw: 1140px;
 }
 
@@ -131,16 +131,16 @@ a { color: inherit; }
   white-space: nowrap;
 }
 
-.btn-green {
-  background: var(--green);
-  color: var(--ink);
-  box-shadow: 0 10px 24px -12px rgba(70, 90, 20, 0.55);
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 10px 24px -12px rgba(63, 45, 200, 0.6);
 }
 
-.btn-green:hover {
-  background: var(--green-deep);
+.btn-primary:hover {
+  background: var(--primary-deep);
   transform: translateY(-1px);
-  box-shadow: 0 14px 28px -12px rgba(70, 90, 20, 0.6);
+  box-shadow: 0 14px 28px -12px rgba(63, 45, 200, 0.68);
 }
 
 .btn-dark {
@@ -149,7 +149,7 @@ a { color: inherit; }
 }
 
 .btn-dark:hover {
-  background: #1b2213;
+  background: #1c1c26;
   transform: translateY(-1px);
 }
 
@@ -191,7 +191,7 @@ a { color: inherit; }
   width: 7px;
   height: 7px;
   border-radius: 2px;
-  background: var(--green);
+  background: var(--primary);
 }
 
 h1 {
@@ -205,7 +205,7 @@ h1 {
 
 h1 em {
   font-style: normal;
-  color: var(--green-deep);
+  color: var(--primary-deep);
 }
 
 .hero p.lede {
@@ -249,7 +249,7 @@ h1 em {
   text-decoration-color: rgba(12, 16, 8, 0.3);
 }
 
-.hero-install a:hover { text-decoration-color: var(--green-deep); }
+.hero-install a:hover { text-decoration-color: var(--primary-deep); }
 
 .hero-notes {
   margin: 20px 0 0;
@@ -268,7 +268,7 @@ h1 em {
   gap: 8px;
 }
 
-.hero-notes svg { flex: none; color: var(--green-deep); }
+.hero-notes svg { flex: none; color: var(--primary-deep); }
 
 .hero-visual {
   position: relative;
@@ -280,7 +280,7 @@ h1 em {
   content: "";
   position: absolute;
   inset: 6% -12% -6% -12%;
-  background: radial-gradient(58% 46% at 55% 42%, rgba(155, 195, 59, 0.34), rgba(155, 195, 59, 0) 72%);
+  background: radial-gradient(58% 46% at 55% 42%, rgba(95, 77, 255, 0.20), rgba(95, 77, 255, 0) 72%);
   filter: blur(6px);
   z-index: 0;
 }
@@ -370,7 +370,7 @@ h2 {
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.16em;
-  color: var(--green-text);
+  color: var(--primary-text);
   font-variant-numeric: tabular-nums;
 }
 
@@ -392,11 +392,11 @@ h2 {
 
 .features {
   background: var(--ink);
-  color: #f4f5ee;
+  color: #f1f1f6;
   padding: 84px 0 92px;
 }
 
-.features .eyebrow { color: rgba(244, 245, 238, 0.55); }
+.features .eyebrow { color: rgba(241, 241, 246, 0.6); }
 .features h2 { color: #fff; }
 
 .features-grid {
@@ -410,8 +410,8 @@ h2 {
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: rgba(155, 195, 59, 0.14);
-  color: var(--green);
+  background: rgba(95, 77, 255, 0.18);
+  color: #b0a4ff;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -461,7 +461,7 @@ h2 {
   font-size: 16px;
 }
 
-.req-list svg { flex: none; margin-top: 3px; color: var(--green-deep); }
+.req-list svg { flex: none; margin-top: 3px; color: var(--primary-deep); }
 
 .req-list strong { font-weight: 600; }
 
@@ -521,7 +521,7 @@ h2 {
   line-height: 1;
   font-weight: 600;
   letter-spacing: -0.02em;
-  color: var(--green-text);
+  color: var(--primary-text);
   font-variant-numeric: tabular-nums;
 }
 
@@ -541,8 +541,8 @@ h2 {
 }
 
 .install-steps li.callout {
-  border-color: var(--green);
-  box-shadow: 0 0 0 3px rgba(155, 195, 59, 0.22), 0 12px 28px -24px rgba(12, 16, 8, 0.5);
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(95, 77, 255, 0.22), 0 12px 28px -24px rgba(12, 16, 8, 0.5);
 }
 
 .install-steps .tag {
@@ -550,8 +550,8 @@ h2 {
   margin-top: 12px;
   padding: 4px 10px;
   border-radius: 999px;
-  background: var(--green);
-  color: var(--ink);
+  background: var(--primary);
+  color: #fff;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -559,6 +559,31 @@ h2 {
 }
 
 .install-steps li.callout h3 { margin-top: 12px; }
+
+.install-shot {
+  margin: 18px 0 0;
+  width: 100%;
+  max-width: 280px;
+}
+
+.install-shot-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.install-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid rgba(12, 16, 8, 0.18);
+  box-shadow: 0 6px 16px -12px rgba(12, 16, 8, 0.5);
+}
 
 .install-cta {
   margin-top: 40px;
@@ -632,7 +657,7 @@ details summary .plus::after {
   transition: opacity 0.2s ease;
 }
 
-details[open] summary .plus { color: var(--green-deep); }
+details[open] summary .plus { color: var(--primary-deep); }
 details[open] summary .plus::after { opacity: 0; }
 
 details .answer {
@@ -656,7 +681,7 @@ details .answer a { color: var(--ink); }
 }
 
 .cta-panel {
-  background: var(--green);
+  background: linear-gradient(135deg, #6a58ff 0%, #5f4dff 52%, #4a37e8 100%);
   border-radius: 28px;
   padding: 64px 56px;
   display: flex;
@@ -669,14 +694,24 @@ details .answer a { color: var(--ink); }
 .cta-panel h2 {
   margin: 0;
   max-width: 16em;
-  color: var(--ink);
+  color: #fff;
 }
 
 .cta-panel p {
   margin: 14px 0 0;
-  color: rgba(12, 16, 8, 0.72);
+  color: rgba(255, 255, 255, 0.86);
   font-size: 16px;
   max-width: 34em;
+}
+
+.cta-panel .btn-dark {
+  background: #fff;
+  color: var(--primary-deep);
+}
+
+.cta-panel .btn-dark:hover {
+  background: #f2f2f9;
+  color: var(--primary-deep);
 }
 
 .cta-actions {
@@ -688,7 +723,7 @@ details .answer a { color: var(--ink); }
 
 .cta-actions .meta {
   font-size: 13.5px;
-  color: rgba(12, 16, 8, 0.62);
+  color: rgba(255, 255, 255, 0.82);
   padding-left: 4px;
 }
 
@@ -767,6 +802,7 @@ details .answer a { color: var(--ink); }
   .install-steps { grid-template-columns: 1fr; gap: 16px; }
   .install-steps li { padding: 22px 22px 24px; }
   .install-cta .btn { width: 100%; }
+  .install-shot { max-width: 100%; }
   .steps, .requirements, .install, .faq { padding: 64px 0 68px; }
   .features { padding: 64px 0 68px; }
   .cta { padding-bottom: 68px; }
