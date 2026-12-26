@@ -237,8 +237,22 @@ h1 em {
   font-size: 14.5px;
 }
 
+.hero-install {
+  margin: 16px 0 0;
+  font-size: 14.5px;
+}
+
+.hero-install a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(12, 16, 8, 0.3);
+}
+
+.hero-install a:hover { text-decoration-color: var(--green-deep); }
+
 .hero-notes {
-  margin: 26px 0 0;
+  margin: 20px 0 0;
   padding: 0;
   list-style: none;
   display: flex;
@@ -465,6 +479,97 @@ h2 {
   color: var(--ink-2);
 }
 
+/* ---------- how to install ---------- */
+
+.install {
+  background: var(--paper-2);
+  padding: 88px 0 96px;
+}
+
+.install-head { max-width: 660px; }
+
+.install-head p {
+  margin: 16px 0 0;
+  font-size: 17.5px;
+  color: var(--ink-2);
+}
+
+.install-steps {
+  margin: 52px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.install-steps li {
+  position: relative;
+  background: #fff;
+  border: 1px solid rgba(12, 16, 8, 0.08);
+  border-radius: 18px;
+  padding: 26px 26px 28px;
+  box-shadow: 0 12px 28px -24px rgba(12, 16, 8, 0.5);
+}
+
+.install-steps .n {
+  display: block;
+  font-size: 30px;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--green-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.install-steps h3 {
+  margin: 16px 0 0;
+  font-size: 18px;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+}
+
+.install-steps p {
+  margin: 8px 0 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+.install-steps li.callout {
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px rgba(155, 195, 59, 0.22), 0 12px 28px -24px rgba(12, 16, 8, 0.5);
+}
+
+.install-steps .tag {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--green);
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.install-steps li.callout h3 { margin-top: 12px; }
+
+.install-cta {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.install-cta .meta {
+  font-size: 14px;
+  color: var(--muted);
+}
+
 /* ---------- faq ---------- */
 
 .faq {
@@ -639,6 +744,7 @@ details .answer a { color: var(--ink); }
   .hero-visual { order: 2; }
   .phone { width: min(320px, 74vw); }
   .steps-grid { grid-template-columns: 1fr; gap: 44px; }
+  .install-steps { grid-template-columns: repeat(2, 1fr); }
   .shot { aspect-ratio: 8 / 9; max-width: 420px; }
   .features-grid { grid-template-columns: repeat(2, 1fr); gap: 36px 32px; }
   .req-grid { grid-template-columns: 1fr; gap: 32px; }
@@ -656,7 +762,10 @@ details .answer a { color: var(--ink); }
   .btn-sm { width: auto; }
   .file-meta { order: 3; }
   .features-grid { grid-template-columns: 1fr; gap: 30px; }
-  .steps, .requirements, .faq { padding: 64px 0 68px; }
+  .install-steps { grid-template-columns: 1fr; gap: 16px; }
+  .install-steps li { padding: 22px 22px 24px; }
+  .install-cta .btn { width: 100%; }
+  .steps, .requirements, .install, .faq { padding: 64px 0 68px; }
   .features { padding: 64px 0 68px; }
   .cta { padding-bottom: 68px; }
   .cta-panel { padding: 36px 24px; }
