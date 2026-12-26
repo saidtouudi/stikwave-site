@@ -46,3 +46,11 @@ p,.req-list span,.meta,.file-meta,.footer-note{color:var(--mute)}
 .cta-panel{background:linear-gradient(135deg,#7c5cff,#4a2bd0);border-radius:32px;padding:52px;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}.cta-panel p,.cta-panel .meta{color:#e4dcff}.cta-actions{display:flex;flex-direction:column;gap:10px;align-items:center}
 .site-footer{border-top:1px solid var(--line);padding:40px 0}.footer-grid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;margin-bottom:20px}.footer-links{flex-wrap:wrap;gap:20px;color:var(--mute);font-size:14px}.footer-note{font-size:13px}
 @media(max-width:800px){.hero .wrap,.req-grid,.steps-grid,.features-grid,.install-steps{grid-template-columns:1fr}section{padding:56px 0}.nav-link{display:none}.cta-panel{padding:32px 22px}}
+
+/* Seven install steps: the last one fills the empty third row. */
+@media(min-width:801px){
+.install-steps li:last-child{grid-column:1/-1;display:flex;align-items:center;gap:28px}
+.install-steps li:last-child h3{margin:0}
+.install-steps li:last-child .step-body{margin:0;flex:1;text-align:right}
+.install-steps li:last-child .step-body p{margin:0}
+}
