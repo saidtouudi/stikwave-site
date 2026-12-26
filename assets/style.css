@@ -506,8 +506,12 @@ h2 {
   gap: 22px;
 }
 
-.install-steps li {
+.install-steps > li {
   position: relative;
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 5;
+  row-gap: 0;
   background: #fff;
   border: 1px solid rgba(12, 16, 8, 0.08);
   border-radius: 18px;
@@ -515,7 +519,8 @@ h2 {
   box-shadow: 0 12px 28px -24px rgba(12, 16, 8, 0.5);
 }
 
-.install-steps .n {
+.install-steps > li > .n {
+  grid-row: 1;
   display: block;
   font-size: 30px;
   line-height: 1;
@@ -526,7 +531,8 @@ h2 {
 }
 
 .install-steps h3 {
-  margin: 16px 0 0;
+  grid-row: 3;
+  margin: 14px 0 0;
   font-size: 18px;
   line-height: 1.3;
   letter-spacing: -0.015em;
@@ -534,6 +540,7 @@ h2 {
 }
 
 .install-steps p {
+  grid-row: 4;
   margin: 8px 0 0;
   font-size: 15px;
   line-height: 1.55;
@@ -546,6 +553,9 @@ h2 {
 }
 
 .install-steps .tag {
+  grid-row: 2;
+  align-self: start;
+  justify-self: start;
   display: inline-block;
   margin-top: 12px;
   padding: 4px 10px;
@@ -558,12 +568,14 @@ h2 {
   text-transform: uppercase;
 }
 
-.install-steps li.callout h3 { margin-top: 12px; }
+
 
 .install-shot {
-  margin: 18px 0 0;
+  grid-row: 5;
+  align-self: start;
+  margin: 20px 0 0;
   width: 100%;
-  max-width: 280px;
+  max-width: 300px;
 }
 
 .install-shot-label {
@@ -574,6 +586,10 @@ h2 {
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--muted);
+}
+
+@supports not (grid-template-rows: subgrid) {
+  .install-steps > li { display: block; }
 }
 
 .install-shot img {
