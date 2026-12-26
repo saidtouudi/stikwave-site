@@ -84,14 +84,15 @@ h1{font-size:clamp(30px,8.4vw,38px);line-height:1.1;margin:12px 0}
 .hero-notes{gap:8px 14px;margin-top:12px}
 
 /* 2. how it works: one swipeable row */
-.steps-grid{display:flex;gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:2px 20px 12px;margin:0 -20px;scrollbar-width:none}
+.steps-grid{display:flex;gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:2px 20px 12px;margin:0 -20px;scrollbar-width:none;scroll-padding-left:20px}
 .steps-grid::-webkit-scrollbar{display:none}
 .step{flex:0 0 74%;scroll-snap-align:start;text-align:left}
-.step .shot{max-width:210px;border-width:6px;border-radius:30px;margin:0 0 10px}
+.step .shot{max-width:210px;border-width:6px;border-radius:30px;margin:0 auto 10px}
 
-/* 3. install: compact list */
-.install-steps li{display:block}
-.install-steps h3{margin-bottom:2px}
-.install-shot{margin-top:10px}
-.install-shot img{max-height:170px}
+/* 3. install: compact list, number inline with the title */
+.install-steps li{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:baseline;padding:14px 16px}
+.install-steps .n{font-size:16px;line-height:1.25}
+.install-steps h3{grid-column:2;margin:0 0 2px}
+.install-steps .step-body{grid-column:1/-1}
+.install-shot{grid-column:1/-1;margin-top:8px}
 }
